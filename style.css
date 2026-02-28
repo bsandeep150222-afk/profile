@@ -1,0 +1,75 @@
+h2 {
+  text-align: center;
+  color: #333;
+  text-transform: uppercase;
+}
+body {
+  background-color: #9cd5ff;
+  color: #555;
+  font-family: cursive;
+}
+div {
+  border-radius: 10px;
+  margin: 10px;
+  padding: 10px;
+}
+#about-me {
+  background-color: #ff7f11;
+}
+#my-city {
+  background-color: #acbfa4;
+}
+#my-sport {
+  background-color: #e2e8ce;
+  text-align: center;
+}
+#my-book {
+  background-color: #262626;
+  text-align: center;
+  color: white;
+}
+#my-book h2 {
+  color: white;
+}
+#my-message {
+  background-color: #9bc264;
+  border: 10px double black;
+}
+#my-gallery {
+  background-color: #9bc264;
+}
+#images img {
+  height: 250px;
+  width: 400px;
+  border-radius: 20px;
+  margin: 10px;
+  border: 10px double black;
+}
+#intro {
+  text-align: center;
+}
+#intro img {
+  border-radius: 30px;
+}
+#my-sport img {
+  border-radius: 30px;
+}
+#my-book img {
+  border-radius: 30px;
+}
+footer {
+  text-align: center;
+}
+#nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+}
+#nav ul a {
+  text-decoration: none;
+  color: #262626;
+}
+#nav ul a:hover {
+  color: blue;
+}
